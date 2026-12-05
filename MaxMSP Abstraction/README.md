@@ -70,11 +70,11 @@ Versions 1.2 through 1.7 were updated with Max 9. Version 1.1 was created with M
 
 This is a spectral Max/MSP abstraction that allows the user to do a spectral freeze of a stereo signal. Additionally, a transient detector option is available. This contains all features available within [br.freeze](https://github.com/guaguanco127/br.freeze), except this version allows the user to crossfade into the next freeze between 50 ms and 10 seconds.
 
-Currently works in any sample rate or bit depth.
+It works at any sample rate or bit depth.
 
-Only works as an abstraction or a device. External objects and RNBO not available yet. An extremely important file is included in each folder called "br.solofreezex.pfft.1.7" do not move or delete this file until you follow all instructions for installation. 
+It only works as an abstraction or a device. External objects and RNBO are not available yet. An extremely important file is included in each folder called "br.solofreezex.pfft.1.7" do not move or delete this file until you follow all instructions for installation. 
   
-**Freeze:** On/Off, Bypass or Freeze.  
+**Freeze:** Turns the freeze on or off (bypass).  
 **Retrigger:** When the freeze is on, this will freeze the current stereo signal. 
 **Crossfade:** Determines the duration of time it takes to crossfade from one freeze to the next. The lowest is 50 ms, the highest is 10,000 ms (10 seconds). An additional freeze cannot be started until the crossfade is completed.  
 **Mix Mode:** "Thru" (the default) lets the dry sound pass through while the freeze is bypassed, and the freeze takes over when you freeze. Use it on a track. "Aux" is silent while bypassed, so you only hear the freeze. Use it on a send/return.    
@@ -153,7 +153,7 @@ Version 1.5 added Dry/Wet (only while frozen), a State outlet and an example pat
 Version 1.4 added Feedback: each new freeze can blend with the current one (up to 50/50) instead of replacing it.  
 Version 1.3 replaced the transient detector with an attack (onset) detector: one freeze per attack, held notes stay frozen, and each automatic freeze holds the attack.  
 Version 1.2 lowered CPU use (the spectral processing switches off while bypassed), made turning the freeze on and off gap-free (on crossfades from the dry sound over the Crossfade time), timed each freeze from the sample rate, and lightened the transient detector.  
-Version 1.1 fixed an issue with stereo and using multiple instances of the abstraction
+Version 1.1 fixed an issue with stereo and with using multiple instances of the abstraction.
 
 ## <a name="Credits"></a>Credits
 

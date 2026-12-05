@@ -58,13 +58,13 @@ Versions 1.2 through 1.7 were updated with Max 9. Version 1.1 was created with M
 
 ## <a name="About"></a>About
 
-This is a spectral Max/MSP abstraction, and Ableton Max for Live device that allows the user to do a spectral freeze of a stereo signal. Additionally, a transient detector option is available. This contains all features available within [br.freeze](https://github.com/guaguanco127/br.freeze), except this version allows the user to crossfade into the next freeze between 50 ms and 10 seconds.
+This is a spectral Max/MSP abstraction and Ableton Max for Live device that allows the user to do a spectral freeze of a stereo signal. Additionally, a transient detector option is available. This contains all features available within [br.freeze](https://github.com/guaguanco127/br.freeze), except this version allows the user to crossfade into the next freeze between 50 ms and 10 seconds.
 
-Currently works in any sample rate or bit depth.
+It works at any sample rate or bit depth.
 
-Only works as an abstraction or a device. External objects and RNBO not available yet. The abstraction needs the file "br.solofreezex.pfft.1.7" in the same folder (it is in the MaxMSP Abstraction folder); the Max for Live device is frozen and already contains it. 
+It only works as an abstraction or a device. External objects and RNBO are not available yet. The abstraction needs the file "br.solofreezex.pfft.1.7" in the same folder (it is in the MaxMSP Abstraction folder); the Max for Live device is frozen and already contains it. 
   
-**Freeze:** On/Off, Bypass or Freeze.  
+**Freeze:** Turns the freeze on or off (bypass).  
 **Retrigger:** When the freeze is on, this will freeze the current stereo signal.  
 **Crossfade:** Determines the duration of time it takes to crossfade from one freeze to the next. The lowest is 50 ms, the highest is 10,000 ms (10 seconds). An additional freeze cannot be started until the crossfade is completed.       
 **Mix Mode:** "Thru" (the default) lets the dry sound pass through while the freeze is bypassed, and the freeze takes over when you freeze. Use it on a track. "Aux" is silent while bypassed, so you only hear the freeze. Use it on a send/return.    
