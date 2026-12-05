@@ -80,7 +80,7 @@ Max For Live brings the power and flexibility of Max to Ableton Live. Max For Li
 
 ## <a name="Install"></a>How To Install
 
-1. Make sure you have the Ableton Live Suite installed in your computer. This was tested on version 11. Make sure Ableton is turned off while installing. 
+1. Make sure you have Ableton Live Suite installed on your computer. This was tested on version 11. Make sure Live is closed while installing. 
 
 2. For Macintosh:  
 Go to your user folder  

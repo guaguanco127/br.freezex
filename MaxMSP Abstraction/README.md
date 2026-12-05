@@ -91,15 +91,15 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 ## <a name="Install"></a>How To Install
 
-1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.  
+1. Make sure you have Max 9 installed on your computer, and that your Max patch is saved inside a folder.  
 
-2. Copy and paste br.freezex.abs.1.7.maxpat inside of the same folder as the Max patch you are using. To try it first, copy _br.freezex.example.1.7.maxpat too.
+2. Copy br.freezex.abs.1.7.maxpat into the same folder as the Max patch you are using. To try it first, copy _br.freezex.example.1.7.maxpat too.
 
 3. Also, copy and paste the file called br.solofreezex.pfft.1.7 into the same folder. If this file is already there, then there is no reason to copy and paste it. **The abstraction will not work without this file.**     
 
 4. In the Max patch you are using, create an object called br.freezex.abs.1.7 
 
-5. Alternatively, you could also create this inside of a bpatcher object and use all of the preset UI objects featured inside the abstraction. To do this, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select the br.freezex.abs.1.7.maxpat located within the same folder as your project. 
+5. Alternatively, you can create this inside a bpatcher object and use all of the preset UI objects featured inside the abstraction. To do this, create a bpatcher object. Then, open its Inspector, select "choose" next to "Patcher File" and select the br.freezex.abs.1.7.maxpat located within the same folder as your project. 
 
 
 ## <a name="Use"></a>How To Use
@@ -123,7 +123,7 @@ Every control has its own inlet. Sending a value to an inlet moves its on-screen
 
 Turning the freeze on crossfades from the dry sound into the freeze over the Crossfade time. Retrigger freezes a new moment while the freeze is on and crossfades into it over the Crossfade time; another retrigger can't happen until that crossfade is complete. Retrigger does nothing while bypassed. Transient Detect triggers one freeze per attack. Feedback sets how much of the current freeze carries into each Retrigger or detected attack.
 
-Double click on the object and you can see inside of the object. This way you can study how it was built.
+Double-click the object to see inside it and study how it was built.
 
 ## <a name="State"></a>State outlet
 
